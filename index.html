@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Türkiye Street Tahmin Oyunu</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- MapillaryJS -->
+  <link rel="stylesheet" href="https://unpkg.com/mapillary-js@4.0.0/dist/mapillary.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="bar">
+    <button id="new">Yeni Tur</button>
+    <button id="check" disabled>Tahmini Kontrol Et</button>
+    <div id="status"></div>
+  </header>
+
+  <main class="grid">
+    <section class="panel">
+      <h2>Görüntü</h2>
+      <div id="viewer"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Tahmin Haritası</h2>
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/mapillary-js@4.0.0/dist/mapillary.min.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
